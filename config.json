@@ -1,0 +1,7 @@
+{
+    "disk_path": "C:/",
+    "min_free_percent": 15,
+    "folder_path": "C:/Users",
+    "max_folder_size_mb": 500,
+    "large_file_threshold_mb": 100
+}
